@@ -1,136 +1,44 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <meta charset="UTF-8" />
+    <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>About | Zeltry</title>
-
-    <link
-      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
-      rel="stylesheet"
-    />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="./style.css" />
+    <title>About Zeltry - Image Tools for Creators</title>
+    <meta name="description" content="Zeltry builds fast, simple browser-based image tools for creators, designers and small teams." />
+    <link rel="canonical" href="https://zeltry.com/about.html" />
+    <meta name="theme-color" content="#090d0b" />
+    <link rel="stylesheet" href="assets/styles.css" />
   </head>
-
   <body>
-    <nav class="navbar navbar-expand-lg navbar-dark bg-dark py-2">
-      <div class="container">
-        <a class="navbar-brand" href="./index.html">
-          <span class="logo-box">Z</span>
-        </a>
-
-        <button
-          class="navbar-toggler"
-          type="button"
-          data-bs-toggle="collapse"
-          data-bs-target="#nav"
-        >
-          <span class="navbar-toggler-icon"></span>
-        </button>
-
-        <div class="collapse navbar-collapse" id="nav">
-          <ul class="navbar-nav mx-auto gap-lg-5 text-center">
-            <li class="nav-item">
-              <a class="nav-link text-white" href="./index.html">home</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link text-white" href="./uiuxdesign.html">works</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link text-white" href="./about.html">about</a>
-            </li>
-          </ul>
-
-          <div class="d-flex justify-content-center gap-4 mt-3 mt-lg-0">
-            <a href="https://www.instagram.com/basumrinmay4/"
-              ><img
-                src="./assets/icons8-instagram-old-48.png"
-                class="social-icon"
-                alt="instagram"
-            /></a>
-            <a href="mailto:basumrinmay4@gmail.com"
-              ><img
-                src="./assets/icons8-gmail-100.png"
-                class="social-icon"
-                alt="mail"
-            /></a>
-            <a href="https://www.linkedin.com/in/basumrinmay4/"
-              ><img
-                src="./assets/icons8-linkedin-48.png"
-                class="social-icon"
-                alt="linkedin"
-            /></a>
-          </div>
-        </div>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="logo" href="index.html">zeltry<span>.</span></a>
+        <button class="menu-toggle" data-menu-toggle aria-controls="site-nav" aria-expanded="false">Menu</button>
+        <nav class="desktop-nav" data-navigation id="site-nav">
+          <a href="index.html#tools">Tools</a>
+          <a href="blog/index.html">Blog</a>
+          <a href="guides/image-optimization.html">Guides</a>
+          <a href="about.html" class="active-nav">About</a>
+        </nav>
+        <a class="btn header-cta" href="tools/compress.html">Try a tool</a>
       </div>
-    </nav>
+    </header>
+    <main class="container content-page">
+      <h1>Tools that remove publishing friction.</h1>
+      <p>Zeltry is a small collection of browser-based image utilities created for designers, creators and small businesses. The goal is simple: make everyday export tasks feel clear and fast.</p>
 
-    <section class="py-5">
-      <div class="container py-5">
-        <div class="row align-items-center justify-content-between gy-5">
-          <div class="col-lg-5">
-            <h1 class="fw-bold text-primary">Hi, I’m Mrinmay</h1>
-            <p class="text-muted mt-3">UI/UX Designer & Frontend Developer</p>
+      <h2>What Zeltry does</h2>
+      <p>The first tools help you compress images for quicker websites, resize visuals for common social formats and extract a starting color palette from a reference image. These utilities run on your device using browser capabilities.</p>
 
-            <p class="text-muted mt-4">
-              I turn complex ideas into clean, usable digital products. I was
-              mentored by a Microsoft UX designer who taught me the secrets of
-              good UX design.
-            </p>
+      <h2>What comes next</h2>
+      <p>Future tools will focus on responsible publishing workflows: thumbnail previews, contrast checks, carousel preparation and accessible export guidance. Useful tools come first; paid creator packs may support development later.</p>
 
-            <a href="./uiuxdesign.html" class="btn btn-primary mt-3 px-4"
-              >view works</a
-            >
-
-            <p class="small text-muted mt-5">
-              Outside work: gaming, fitness, and exploring design ideas.
-            </p>
-          </div>
-
-          <div class="col-lg-4 text-center">
-            <img
-              src="./assets/coding.gif"
-              class="hero-img img-fluid"
-              alt="coding animation"
-            />
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="bg-soft cta-section d-flex align-items-center text-center">
-      <div class="container">
-        <h2 class="fw-bold text-primary">
-          let’s build something useful together
-        </h2>
-        <p class="text-muted small mx-auto mt-3" style="max-width: 520px">
-          I design clean websites, landing pages, UI/UX screens, and simple
-          product experiences.
-        </p>
-
-        <div class="d-flex justify-content-center gap-3 flex-wrap mt-4">
-          <a href="tel:+918240745095" class="btn btn-outline-dark px-4">call</a>
-          <a
-            href="mailto:basumrinmay4@gmail.com"
-            class="btn btn-outline-dark px-4"
-            >mail</a
-          >
-        </div>
-      </div>
-    </section>
-
-    <footer class="bg-dark text-white-50 py-4">
-      <div
-        class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-3"
-      >
-        <span>© 2026 mrinmay, portfolio</span>
-      </div>
+      <h2>Contact</h2>
+      <p>Questions, feedback or a tool suggestion? Email <a href="mailto:basumrinmay4@gmail.com">basumrinmay4@gmail.com</a>.</p>
+    </main>
+    <footer class="site-footer">
+      <div class="container footer-inner"><p>&copy; <span data-year></span> Zeltry.</p><nav class="footer-links"><a href="privacy.html">Privacy</a><a href="index.html#tools">Tools</a><a href="guides/image-optimization.html">Guides</a></nav></div>
     </footer>
-
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/app.js"></script>
   </body>
 </html>

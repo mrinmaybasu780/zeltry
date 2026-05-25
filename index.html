@@ -1,305 +1,441 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <meta charset="UTF-8" />
+    <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Zeltry</title>
-
-    <link
-      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
-      rel="stylesheet"
-    />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="./style.css" />
+    <title>Zeltry - Free Image Tools for Creators</title>
+    <meta name="description" content="Compress images, resize social posts and extract color palettes in your browser. Fast, private image tools for creators. No upload, no account." />
+    <link rel="canonical" href="https://zeltry.com/" />
+    <meta property="og:title" content="Zeltry - Make every image ready to publish" />
+    <meta property="og:description" content="Fast browser tools for compressing, resizing and extracting palettes. Private by default." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://zeltry.com/" />
+    <meta name="theme-color" content="#090d0b" />
+    <link rel="stylesheet" href="assets/styles.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "Zeltry",
+        "url": "https://zeltry.com/",
+        "description": "Browser-based image tools for creators and marketers."
+      }
+    </script>
   </head>
-
   <body>
-    <nav class="navbar navbar-expand-lg navbar-dark bg-dark py-2">
-      <div class="container">
-        <a class="navbar-brand" href="./index.html">
-          <span class="logo-box">Z</span>
-        </a>
+    <a class="skip-link" href="#main">Skip to content</a>
 
-        <button
-          class="navbar-toggler"
-          type="button"
-          data-bs-toggle="collapse"
-          data-bs-target="#nav"
-        >
-          <span class="navbar-toggler-icon"></span>
-        </button>
-
-        <div class="collapse navbar-collapse" id="nav">
-          <ul class="navbar-nav mx-auto gap-lg-5 text-center">
-            <li class="nav-item">
-              <a class="nav-link text-white" href="./index.html">home</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link text-white" href="./uiuxdesign.html">works</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link text-white" href="./about.html">about</a>
-            </li>
-          </ul>
-
-          <div class="d-flex justify-content-center gap-4 mt-3 mt-lg-0">
-            <a href="https://www.instagram.com/basumrinmay4/"
-              ><img
-                src="./assets/icons8-instagram-old-48.png"
-                class="social-icon"
-                alt="instagram"
-            /></a>
-            <a href="mailto:basumrinmay4@gmail.com"
-              ><img
-                src="./assets/icons8-gmail-100.png"
-                class="social-icon"
-                alt="mail"
-            /></a>
-            <a href="https://www.linkedin.com/in/basumrinmay4/"
-              ><img
-                src="./assets/icons8-linkedin-48.png"
-                class="social-icon"
-                alt="linkedin"
-            /></a>
-          </div>
-        </div>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="logo" href="index.html" aria-label="Zeltry home">zeltry<span>.</span></a>
+        <button class="menu-toggle" data-menu-toggle aria-controls="site-nav" aria-expanded="false">Menu</button>
+        <nav class="desktop-nav" data-navigation id="site-nav" aria-label="Main navigation">
+          <a href="index.html#tools">Tools</a>
+          <a href="blog/index.html">Blog</a>
+          <a href="guides/image-optimization.html">Guides</a>
+          <a href="about.html">About</a>
+        </nav>
+        <a class="btn header-cta" href="tools/compress.html">Try a tool</a>
       </div>
-    </nav>
+    </header>
 
-    <section class="bg-soft text-center py-5">
-      <div class="container py-5">
-        <h1 class="fw-bold">i make <span class="loop-text"></span> design</h1>
+    <main id="main">
 
-        <a href="./uiuxdesign.html" class="btn btn-primary mt-3 px-4">
-          view my work
-        </a>
-
-        <div class="mt-5">
-          <img
-            src="./assets/homedesigngif.gif"
-            class="hero-img img-fluid"
-            alt="design animation"
-          />
-        </div>
-      </div>
-    </section>
-
-    <section class="py-5">
-      <div class="container py-5">
-        <div class="text-center mb-5">
-          <h2 class="fw-bold">my <span class="text-primary">works</span></h2>
-          <p class="text-muted small">ui ux, motion, 3D,<br />development</p>
-        </div>
-
-        <div class="row g-5">
-          <div class="col-12 col-sm-6 col-lg-3">
-            <div class="project-card">
-              <div class="project-img-box mb-4">
-                <img
-                  src="./assets/fintechimg.png"
-                  class="project-img"
-                  alt="fintech website design"
-                />
-              </div>
-              <h6>fintech-website design</h6>
-              <p>fintech page design focused on clear communication.</p>
-              <a
-                href="https://www.figma.com/proto/EIg2PSfsEf6aNAZdZIak1Q/BrainWave?node-id=5-237&viewport=-259%2C293%2C0.53&t=g82nIxY6BeqRmJn9-1&scaling=min-zoom&content-scaling=fixed&starting-point-node-id=5%3A237&page-id=4%3A128"
-                class="btn btn-primary btn-sm"
-                >view design</a
-              >
+      <!-- ── HERO ── -->
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <h1>Make every image ready to publish.</h1>
+            <p>Fast browser tools for compressing, resizing and extracting palettes. Built for creators who want clean exports without complicated software.</p>
+            <div class="hero-actions">
+              <a class="btn" href="tools/compress.html">Compress an image</a>
+              <a class="btn btn-secondary" href="#tools">Explore tools</a>
             </div>
+            <p class="privacy-note">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M12 3.5 19 6v5.4c0 4.3-2.8 7.7-7 9.1-4.2-1.4-7-4.8-7-9.1V6l7-2.5Z" /><path fill="none" stroke="currentColor" stroke-width="1.8" d="m9.1 12 2 2 4-4.4" /></svg>
+              Private by default. Images are processed on your device.
+            </p>
           </div>
 
-          <div class="col-12 col-sm-6 col-lg-3">
-            <div class="project-card">
-              <div class="project-img-box mb-4">
-                <img
-                  src="./assets/spotifygif.gif"
-                  class="project-img"
-                  alt="spotify ux case study"
-                />
-              </div>
-              <h6>spotify ux case study</h6>
-              <p>why users fail to complete the purchase on mobile.</p>
-              <a
-                href="https://www.figma.com/design/Kpx3cpwCYF7mMzfFqYjWZm/Case-Study-Spotify?node-id=3-299&p=f&t=s8zulVNmjvs2Lf0N-0"
-                class="btn btn-primary btn-sm"
-                >view case study</a
-              >
+          <div class="tool-panel" data-compressor>
+            <div class="panel-header">
+              <h2>Image Compressor</h2>
+              <span class="panel-status" data-status>Select an image</span>
             </div>
-          </div>
-
-          <div class="col-12 col-sm-6 col-lg-3">
-            <div class="project-card">
-              <div class="project-img-box mb-4">
-                <img
-                  src="./assets/Hand and iPhone 16 Pro.png"
-                  class="project-img"
-                  alt="habitual app design"
-                />
+            <label class="dropzone" data-dropzone>
+              <input type="file" accept="image/png,image/jpeg,image/webp" data-file />
+              <img class="preview-image" data-preview alt="Selected image preview" />
+              <span class="upload-icon">
+                <svg width="23" height="23" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M12 16V4m0 0L7.5 8.5M12 4l4.5 4.5M4 16.5V20h16v-3.5" /></svg>
+              </span>
+              <span class="drop-title">Drop an image here</span>
+              <span class="drop-hint">PNG, JPG or WEBP up to your browser limit</span>
+            </label>
+            <div class="control-row">
+              <div>
+                <label for="hero-quality">Quality</label>
+                <div class="quality-wrap">
+                  <input id="hero-quality" data-quality type="range" min="20" max="100" value="76" />
+                  <span class="quality-value" data-quality-value>76%</span>
+                </div>
               </div>
-              <h6>habitual app design</h6>
-              <p>shopping platform designed to adapt to user behavior.</p>
-              <a
-                href="https://www.figma.com/proto/rHf15zqXhsKxtSioQpMGKR/Habitual-%E2%80%94-Personalized-Shopping-Experience?page-id=26629%3A2887&node-id=26629-5513&p=f&viewport=80%2C2138%2C0.21&t=pk7bLF2Hebt6yExX-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=26629%3A5459&show-proto-sidebar=1"
-                class="btn btn-primary btn-sm"
-                >view prototype</a
-              >
+              <div class="field">
+                <label for="hero-format">Format</label>
+                <select id="hero-format" data-format>
+                  <option value="image/webp">WEBP</option>
+                  <option value="image/jpeg">JPG</option>
+                  <option value="image/png">PNG</option>
+                </select>
+              </div>
             </div>
-          </div>
-
-          <div class="col-12 col-sm-6 col-lg-3">
-            <div class="project-card">
-              <div class="project-img-box mb-4">
-                <img
-                  src="./assets/ball gif (2).gif"
-                  class="project-img"
-                  alt="minimal 3D motion loop"
-                />
-              </div>
-              <h6>minimal 3D motion loop</h6>
-              <p>seamless 3D loop exploring rhythm and flow.</p>
-              <a
-                href="https://dribbble.com/shots/27313549-Minimal-3D-Motion-Loop"
-                class="btn btn-primary btn-sm"
-                >view design</a
-              >
-            </div>
-          </div>
-
-          <div class="col-12 col-sm-6 col-lg-3">
-            <div class="project-card">
-              <div class="project-img-box mb-4">
-                <img
-                  src="./assets/credimage.png"
-                  class="project-img"
-                  alt="cred ux case study"
-                />
-              </div>
-              <h6>CRED's ux case study</h6>
-              <p>payment proof visibility in mobile banking app.</p>
-              <a
-                href="https://www.figma.com/design/K6SgcZBekp3eJPzAoNCLMR/Cred-UX-Case-Study?node-id=9-2556&t=Tc85GaWwQUBdm2nm-1"
-                class="btn btn-primary btn-sm"
-                >view case study</a
-              >
-            </div>
-          </div>
-
-          <div class="col-12 col-sm-6 col-lg-3">
-            <div class="project-card">
-              <div class="project-img-box mb-4">
-                <img
-                  src="./assets/daewebuikit.png"
-                  class="project-img"
-                  alt="design system"
-                />
-              </div>
-              <h6>design system</h6>
-              <p>design system for dae pumps to ensure consistency.</p>
-              <a
-                href="https://www.figma.com/design/v65bvXuwWl4AUX2r61pTS5/DAE-Design-System-Main?node-id=23-343&t=9eVaRJKO5XtEgbU8-1"
-                class="btn btn-primary btn-sm"
-                >view figma file</a
-              >
-            </div>
-          </div>
-
-          <div class="col-12 col-sm-6 col-lg-3">
-            <div class="project-card">
-              <div class="project-img-box mb-4">
-                <img
-                  src="./assets/codebuddymainimage.png"
-                  class="project-img"
-                  alt="website redesign"
-                />
-              </div>
-              <h6>website re-design</h6>
-              <p>re-designed the existing codebuddy website for clarity.</p>
-              <a
-                href="https://www.figma.com/design/uCEK4iDwIp53cOyySrgesP/codebuddy?node-id=0-1&t=ULbHok8e9qPvDHd4-1"
-                class="btn btn-primary btn-sm"
-                >view case study</a
-              >
-            </div>
-          </div>
-
-          <div class="col-12 col-sm-6 col-lg-3">
-            <div class="project-card">
-              <div class="project-img-box mb-4">
-                <img
-                  src="./assets/eddypump.png"
-                  class="project-img"
-                  alt="product design page"
-                />
-              </div>
-              <h6>product design page</h6>
-              <p>re-designed product page for complex dredging website.</p>
-              <a
-                href="https://www.figma.com/proto/MkLijkLUzchbMsZ65fDwAf/Eddy-Pump-New-Landing-Page?node-id=124-721&viewport=570%2C175%2C0.17&t=Ah0YM59PzkT0w6fd-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=124%3A721&page-id=124%3A720"
-                class="btn btn-primary btn-sm"
-                >view prototype</a
-              >
+            <div class="output-row">
+              <p class="output-metric">Original <strong data-source-size>--</strong></p>
+              <p class="output-metric">Export <strong data-output-size>--</strong></p>
+              <button class="btn btn-quiet" type="button" data-download disabled>Download</button>
             </div>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <section class="bg-soft cta-section d-flex align-items-center text-center">
-      <div class="container">
-        <h2 class="fw-bold text-primary">
-          let’s build something useful together
-        </h2>
-        <p class="text-muted small mx-auto mt-3" style="max-width: 520px">
-          I design clean websites, landing pages, UI/UX screens, and simple
-          product experiences.
-        </p>
-
-        <div class="d-flex justify-content-center gap-3 flex-wrap mt-4">
-          <a href="tel:+918240745095" class="btn btn-outline-dark px-4">call</a>
-          <a
-            href="mailto:basumrinmay4@gmail.com"
-            class="btn btn-outline-dark px-4"
-            >mail</a
-          >
+      <!-- ── FREE TOOLS ── -->
+      <section class="section section-rule" id="tools">
+        <div class="container">
+          <div class="section-heading">
+            <h2>Tools made for<br />everyday publishing.</h2>
+            <p>No account, no install and no upload queue. Start with the image tasks creators repeat every week.</p>
+          </div>
+          <div class="tools-grid">
+            <article class="tool-card">
+              <div class="tool-card-icon">
+                <svg width="27" height="27" viewBox="0 0 28 28" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.7" d="M5 19.5V23h3.5M23 8.5V5h-3.5M7 7l14 14M21 7 7 21" /></svg>
+              </div>
+              <h3>Image Compressor</h3>
+              <p>Reduce JPG, PNG or WebP export size without sending your file away.</p>
+              <a class="tool-link" href="tools/compress.html">Open tool &rarr;</a>
+            </article>
+            <article class="tool-card">
+              <div class="tool-card-icon">
+                <svg width="27" height="27" viewBox="0 0 28 28" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.7" d="M5 10V5h5M18 5h5v5M23 18v5h-5M10 23H5v-5M9 9h10v10H9z" /></svg>
+              </div>
+              <h3>Social Image Resizer</h3>
+              <p>Prepare precise Instagram, YouTube and LinkedIn image sizes in seconds.</p>
+              <a class="tool-link" href="tools/resize.html">Open tool &rarr;</a>
+            </article>
+            <article class="tool-card">
+              <div class="tool-card-icon">
+                <svg width="27" height="27" viewBox="0 0 28 28" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.7" d="M14 4c5 5.6 7 8 7 12a7 7 0 0 1-14 0c0-4 2-6.4 7-12Z" /><path fill="none" stroke="currentColor" stroke-width="1.7" d="M10 17c.8 1.7 2 2.5 4 2.5" /></svg>
+              </div>
+              <h3>Palette Extractor</h3>
+              <p>Pull five usable colors from any image and copy the hex values.</p>
+              <a class="tool-link" href="tools/palette.html">Open tool &rarr;</a>
+            </article>
+          </div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <footer class="bg-dark text-white-50 py-4">
-      <div
-        class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-3"
-      >
-        <span>© 2026 mrinmay, portfolio</span>
-
-        <div class="d-flex gap-4">
-          <a href="https://www.instagram.com/basumrinmay4/"
-            ><img
-              src="./assets/icons8-instagram-old-48.png"
-              class="social-icon"
-              alt="instagram"
-          /></a>
-          <a href="mailto:basumrinmay4@gmail.com"
-            ><img
-              src="./assets/icons8-gmail-100.png"
-              class="social-icon"
-              alt="mail"
-          /></a>
-          <a href="https://www.linkedin.com/in/basumrinmay4/"
-            ><img
-              src="./assets/icons8-linkedin-48.png"
-              class="social-icon"
-              alt="linkedin"
-          /></a>
+      <!-- ── WHY ── -->
+      <section class="section section-rule" id="why">
+        <div class="container trust-grid">
+          <h2>Small tools.<br />Clean workflow.</h2>
+          <article class="trust-item">
+            <h3>Private processing</h3>
+            <p>Your selected image stays in the browser while the tool is open.</p>
+          </article>
+          <article class="trust-item">
+            <h3>Instant export</h3>
+            <p>Choose settings, preview the result and download immediately.</p>
+          </article>
+          <article class="trust-item">
+            <h3>Made for content</h3>
+            <p>Useful presets and design-friendly outputs instead of technical clutter.</p>
+          </article>
         </div>
+      </section>
+
+      <!-- ── PRO / COMING SOON ── -->
+      <section class="section section-rule" id="pro">
+        <div class="container">
+          <div class="pro-band">
+            <div>
+              <h2>Creator Export Pack</h2>
+              <p>A future premium collection of polished social templates, cover layouts and publishing checklists. Join the early-access list while the first edition is being prepared.</p>
+              <div class="pro-tools-grid">
+                <div class="pro-tool-item">
+                  <span class="lock-icon">🔒</span>
+                  <div><strong>Background Remover</strong>AI-powered, 1 click</div>
+                  <span class="badge-soon">Soon</span>
+                </div>
+                <div class="pro-tool-item">
+                  <span class="lock-icon">🔒</span>
+                  <div><strong>Bulk Resizer</strong>100 images at once</div>
+                  <span class="badge-soon">Soon</span>
+                </div>
+                <div class="pro-tool-item">
+                  <span class="lock-icon">🔒</span>
+                  <div><strong>AI Caption Generator</strong>With hashtags</div>
+                  <span class="badge-soon">Soon</span>
+                </div>
+                <div class="pro-tool-item">
+                  <span class="lock-icon">🔒</span>
+                  <div><strong>SEO Scorer</strong>Optimize before publishing</div>
+                  <span class="badge-soon">Soon</span>
+                </div>
+              </div>
+              <div class="razorpay-note">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg>
+                Payments via <strong>Razorpay</strong> &nbsp;·&nbsp; Launching at ₹199/month
+              </div>
+            </div>
+            <div class="pro-action">
+              <a class="btn" href="mailto:basumrinmay4@gmail.com?subject=Zeltry%20Pro%20early%20access">Join early access</a>
+              <small>No payment collected yet</small>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ── BLOG ── -->
+      <section class="section section-rule" id="blog">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <h2>From the<br />Zeltry blog.</h2>
+              <p>Guides and insights on image optimization, AI tools and creator workflows.</p>
+            </div>
+            <a class="btn btn-secondary" href="blog/index.html">All articles &rarr;</a>
+          </div>
+
+          <div class="blog-grid">
+
+            <!-- Featured -->
+            <a href="blog/chatgpt-prompt-tips.html" style="display:block;">
+              <article class="tool-card blog-card featured-post">
+                <div class="blog-thumb ph-1">
+                  <!-- REPLACE: <img src="images/thumb-chatgpt.jpg" alt="ChatGPT Prompt Tips 2026"> -->
+                  <span style="position:relative;z-index:1;">🤖</span>
+                </div>
+                <div class="blog-body">
+                  <span class="new-badge">Latest</span>
+                  <span class="blog-tag">AI Tools</span>
+                  <h3>10 ChatGPT Prompt Tips That Will 10x Your Results in 2026</h3>
+                  <p>Most people use ChatGPT completely wrong. These 10 proven prompt engineering techniques will transform how you interact with AI — and save you hours every week.</p>
+                  <div class="blog-meta">
+                    <span>May 25, 2026 &nbsp;·&nbsp; 8 min read</span>
+                    <span class="blog-read-link">Read article &rarr;</span>
+                  </div>
+                </div>
+              </article>
+            </a>
+
+            <!-- Card 2 -->
+            <a href="blog/best-ai-tools-2026.html" style="display:block;">
+              <article class="tool-card blog-card">
+                <div class="blog-thumb ph-2">
+                  <!-- REPLACE: <img src="images/thumb-ai-tools.jpg" alt="Best AI Tools 2026"> -->
+                  <span style="position:relative;z-index:1;">⚡</span>
+                </div>
+                <div class="blog-body">
+                  <span class="blog-tag">Productivity</span>
+                  <h3>5 Free AI Tools That Make You 10x More Productive</h3>
+                  <p>Tested and reviewed: the best completely free AI tools changing how creators work in 2026.</p>
+                  <div class="blog-meta">
+                    <span>May 20, 2026 &nbsp;·&nbsp; 6 min</span>
+                    <span class="blog-read-link">Read &rarr;</span>
+                  </div>
+                </div>
+              </article>
+            </a>
+
+            <!-- Card 3 -->
+            <a href="blog/ai-jobs-future.html" style="display:block;">
+              <article class="tool-card blog-card">
+                <div class="blog-thumb ph-3">
+                  <!-- REPLACE: <img src="images/thumb-ai-jobs.jpg" alt="AI and Jobs Future"> -->
+                  <span style="position:relative;z-index:1;">💼</span>
+                </div>
+                <div class="blog-body">
+                  <span class="blog-tag">Future of Work</span>
+                  <h3>Will AI Replace Your Job? Here's the Honest Truth</h3>
+                  <p>The answer is more nuanced than headlines suggest. Here's what's actually happening to jobs.</p>
+                  <div class="blog-meta">
+                    <span>May 15, 2026 &nbsp;·&nbsp; 7 min</span>
+                    <span class="blog-read-link">Read &rarr;</span>
+                  </div>
+                </div>
+              </article>
+            </a>
+
+            <!-- Placeholder slot -->
+            <a href="blog/index.html" style="display:block;">
+              <article class="tool-card blog-card" style="border-color:rgba(184,243,74,0.2);background:linear-gradient(145deg,rgba(184,243,74,0.04),rgba(184,243,74,0.01));min-height:260px;align-items:stretch;">
+                <div style="padding:2rem 1.6rem;display:flex;flex-direction:column;justify-content:center;gap:1rem;flex:1;">
+                  <span style="font-size:0.68rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;color:var(--accent);">Every Tuesday</span>
+                  <h3 style="font-size:1.1rem;letter-spacing:-0.04em;line-height:1.25;margin:0;color:var(--ink);">A new article every single week.</h3>
+                  <p style="font-size:0.85rem;color:var(--muted);margin:0;line-height:1.6;">AI tools, image workflows and creator tips — written to actually be useful.</p>
+                  <div style="display:flex;align-items:center;gap:0.65rem;margin-top:0.25rem;">
+                    <span style="display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:50%;background:var(--accent);color:#101508;font-size:0.8rem;font-weight:700;flex-shrink:0;">→</span>
+                    <span style="font-size:0.82rem;color:var(--accent);font-weight:600;">Subscribe for free</span>
+                  </div>
+                </div>
+              </article>
+            </a>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- ── NEWSLETTER ── -->
+      <section class="section section-rule" id="newsletter">
+        <div class="container">
+          <div class="newsletter-band">
+            <div>
+              <h2>Weekly tips for creators.</h2>
+              <p>Image tricks, new tool updates, AI workflow ideas and publishing guides — one email a week, no filler.</p>
+            </div>
+            <div>
+              <form class="nl-form" action="https://zeltry.us5.list-manage.com/subscribe/post?u=bb8cd3cc6ef841777c8296711&id=f1b4835218&f_id=005b40edf0" method="post" target="_blank" id="mc-embedded-subscribe-form" name="mc-embedded-subscribe-form">
+              <input type="email" name="EMAIL" placeholder="you@email.com" required aria-label="Email address" />
+              <button class="btn" type="submit">Subscribe</button>
+              <div style="position:absolute;left:-5000px;" aria-hidden="true"><input type="text" name="b_bb8cd3cc6ef841777c8296711_f1b4835218" tabindex="-1" value=""></div>
+            </form>
+              <p class="nl-note">No spam &nbsp;·&nbsp; Unsubscribe any time</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>&copy; <span data-year></span> Zeltry. Image tools for creators.</p>
+        <nav class="footer-links" aria-label="Footer">
+          <a href="about.html">About</a>
+          <a href="blog/index.html">Blog</a>
+          <a href="guides/image-optimization.html">Guides</a>
+          <a href="privacy.html">Privacy</a>
+          <a href="mailto:basumrinmay4@gmail.com">Contact</a>
+        </nav>
       </div>
     </footer>
 
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/app.js"></script>
+    <script src="assets/tools.js"></script>
+
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+    <script>
+      /* ── Newsletter ── */
+      /* Mailchimp handles form submission */
+
+      /* ── GSAP Animations ── */
+      gsap.registerPlugin(ScrollTrigger);
+
+      /* Cursor glow that follows mouse */
+      var glow = document.createElement('div');
+      glow.style.cssText = 'position:fixed;width:420px;height:420px;border-radius:50%;pointer-events:none;z-index:0;background:radial-gradient(circle,rgba(184,243,74,0.07) 0%,transparent 70%);transform:translate(-50%,-50%);transition:opacity 0.3s;top:50%;left:50%;';
+      document.body.appendChild(glow);
+      document.addEventListener('mousemove', function(e) {
+        gsap.to(glow, { x: e.clientX, y: e.clientY, duration: 0.6, ease: 'power2.out',
+          overwrite: 'auto',
+          onUpdate: function() {
+            glow.style.left = '0'; glow.style.top = '0';
+            glow.style.transform = 'translate(' + e.clientX + 'px,' + e.clientY + 'px) translate(-50%,-50%)';
+          }
+        });
+      });
+      document.addEventListener('mouseleave', function() { glow.style.opacity = '0'; });
+      document.addEventListener('mouseenter', function() { glow.style.opacity = '1'; });
+
+      /* ── Hero entrance (fires immediately) ── */
+      var heroTl = gsap.timeline({ defaults: { ease: 'power3.out' } });
+      heroTl
+        .from('.site-header', { y: -20, opacity: 0, duration: 0.7 })
+        .from('.hero h1', { y: 70, opacity: 0, duration: 1, skewY: 1.5 }, '-=0.3')
+        .from('.hero-copy > p', { y: 40, opacity: 0, duration: 0.9 }, '-=0.55')
+        .from('.hero-actions', { y: 30, opacity: 0, duration: 0.8 }, '-=0.6')
+        .from('.privacy-note', { y: 20, opacity: 0, duration: 0.7 }, '-=0.55')
+        .from('.tool-panel', { x: 60, opacity: 0, duration: 1.1, ease: 'power2.out' }, '-=1.1');
+
+      /* ── Tools section — stagger cards ── */
+      gsap.from('.tools-grid .tool-card', {
+        scrollTrigger: { trigger: '.tools-grid', start: 'top 80%' },
+        y: 55, opacity: 0, duration: 0.75, stagger: 0.12, ease: 'power2.out'
+      });
+
+      /* ── Section headings slide in ── */
+      gsap.utils.toArray('.section-heading').forEach(function(el) {
+        gsap.from(el, {
+          scrollTrigger: { trigger: el, start: 'top 85%' },
+          x: -30, opacity: 0, duration: 0.8, ease: 'power2.out'
+        });
+      });
+
+      /* ── Trust items ── */
+      gsap.from('.trust-item', {
+        scrollTrigger: { trigger: '.trust-grid', start: 'top 82%' },
+        y: 40, opacity: 0, duration: 0.7, stagger: 0.1, ease: 'power2.out'
+      });
+      gsap.from('.trust-grid h2', {
+        scrollTrigger: { trigger: '.trust-grid', start: 'top 82%' },
+        y: 30, opacity: 0, duration: 0.8, ease: 'power2.out'
+      });
+
+      /* ── Pro band ── */
+      gsap.from('.pro-band', {
+        scrollTrigger: { trigger: '.pro-band', start: 'top 82%' },
+        y: 50, opacity: 0, scale: 0.98, duration: 0.9, ease: 'power2.out'
+      });
+      gsap.from('.pro-tool-item', {
+        scrollTrigger: { trigger: '.pro-tools-grid', start: 'top 85%' },
+        x: -20, opacity: 0, duration: 0.6, stagger: 0.08, ease: 'power2.out'
+      });
+
+      /* ── Blog cards ── */
+      gsap.utils.toArray('#blog .blog-card, #blog .tool-card').forEach(function(card, i) {
+        gsap.from(card, {
+          scrollTrigger: { trigger: card, start: 'top 88%' },
+          y: 45, opacity: 0, duration: 0.75, delay: i * 0.05, ease: 'power2.out'
+        });
+      });
+
+      /* ── Newsletter ── */
+      gsap.from('.newsletter-band', {
+        scrollTrigger: { trigger: '.newsletter-band', start: 'top 85%' },
+        y: 40, opacity: 0, duration: 0.9, ease: 'power2.out'
+      });
+
+      /* ── Accent line draw under logo on load ── */
+      gsap.from('.logo span', {
+        scaleX: 0, duration: 0.8, delay: 0.4,
+        transformOrigin: 'left center', ease: 'power3.out'
+      });
+
+      /* ── Tool card magnetic hover ── */
+      document.querySelectorAll('.tool-card').forEach(function(card) {
+        card.addEventListener('mousemove', function(e) {
+          var rect = card.getBoundingClientRect();
+          var mx = ((e.clientX - rect.left) / rect.width - 0.5) * 10;
+          var my = ((e.clientY - rect.top) / rect.height - 0.5) * 10;
+          gsap.to(card, { rotateY: mx, rotateX: -my, duration: 0.4, ease: 'power2.out',
+            transformPerspective: 800, transformOrigin: 'center' });
+        });
+        card.addEventListener('mouseleave', function() {
+          gsap.to(card, { rotateY: 0, rotateX: 0, duration: 0.5, ease: 'elastic.out(1,0.6)' });
+        });
+      });
+
+      /* ── Smooth number counting for hero stats (if any) ── */
+      document.querySelectorAll('[data-count]').forEach(function(el) {
+        var target = parseInt(el.dataset.count);
+        gsap.from({ val: 0 }, {
+          scrollTrigger: { trigger: el, start: 'top 85%' },
+          val: target, duration: 1.5, ease: 'power2.out',
+          onUpdate: function() { el.textContent = Math.round(this.targets()[0].val); }
+        });
+      });
+    </script>
   </body>
 </html>
