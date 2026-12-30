@@ -6,3 +6,7 @@
 
 /assets/*
   Cache-Control: public, max-age=604800
+
+
+https://zeltry-mrinmay.pages.dev/*
+  X-Robots-Tag: noindex, nofollow
