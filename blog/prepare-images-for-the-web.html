@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to Prepare Images for the Web | Zeltry</title>
+<meta name="description" content="A practical workflow for choosing dimensions, compressing an image and checking the result before you publish.">
+<link rel="canonical" href="https://zeltry.com/blog/prepare-images-for-the-web">
+<link rel="stylesheet" href="../assets/styles.css">
+  <style>.post-prose h2[id] { scroll-margin-top: 100px; }</style>
+</head>
+<body>
+<header class="site-header">
+<div class="container header-inner">
+<a class="logo" href="../">zeltry<span>.</span></a>
+<nav aria-label="Main navigation"><a href="./">Blog</a> · <a href="../#tools">Tools</a></nav>
+</div>
+</header>
+<main class="post-page-wrap">
+<header class="post-header">
+<span class="post-tag-label">Image Tips</span>
+<h1>How to Prepare Images for the Web: Resize, Compress and Check</h1>
+<div class="post-meta-row"><time datetime="2026-12-30">December 30, 2026</time></div>
+</header>
+<hr class="post-divider">
+<div class="post-layout">
+<article class="post-prose">
+<p>A crisp image makes a page feel finished, but the original file from a camera or design app can be much larger than the space it will occupy. Preparing a separate web copy helps you balance detail and file size without touching your original.</p>
+<p>The goal is not the smallest possible file. It is a file that looks good at the size people will see, loads reasonably and works in the places you plan to use it.</p>
+<h2 id="destination">1. Start with the destination</h2>
+<p>Decide where the image will appear: a wide page banner, a small article thumbnail or a social post. Check the space and its shape first. A square image and a wide banner have different aspect ratios, so one version may not suit both.</p>
+<p>Keep the original in a safe folder. Make a copy for each important destination, and use descriptive names such as product-demo-wide.webp rather than overwriting your source.</p>
+<h2 id="dimensions">2. Choose the dimensions</h2>
+<p>Use dimensions appropriate to the largest space in which the image will appear. A thumbnail rarely needs the full resolution of a camera original. For sharper display on high-density screens, you may want more pixels than the displayed width; check the result on the devices you support.</p>
+<p>Zeltry's <a href="../tools/resize.html">Social Image Resizer</a> offers presets and custom width and height fields. Start with artwork in the same shape as the target: resizing to a different aspect ratio may stretch the image. If you need a different shape, crop or recompose a copy first. Enlarging a small source cannot recover detail that was never there.</p>
+<h2 id="compress">3. Compress a copy</h2>
+<p>Open Zeltry's <a href="../tools/compress.html">Image Compressor</a>, choose a PNG, JPG or WebP image, select an output format and adjust the quality control. Compare the result at its intended display size before downloading. Try a smaller file, then step back up if text, edges or fine texture look noticeably worse.</p>
+<p>WebP can be a useful starting point for web images; JPG is a common choice for photographs, while PNG can be useful where transparency or sharp graphics matter. The best result depends on the image and the destination, so compare exported copies rather than relying on one setting for everything.</p>
+<h2 id="check">4. Check the exported file</h2>
+<p>Open the downloaded copy and look at it at the size it will appear. Check faces, small text, gradients and edges. If a transparent image is needed, place it against the intended background too. Compare file sizes, but do not accept visible damage just to win a smaller number.</p>
+<p>Upload the copy to your page and check the actual layout on a phone and a larger screen. A file that looks fine in isolation can be cropped, stretched or displayed larger than expected by a site template. Revisit the dimensions or composition if the important part is cut off.</p>
+<h2 id="context">5. Add useful context</h2>
+<p>Give meaningful images concise alternative text that conveys their purpose in the page. If an image is purely decorative and adds no information, an empty alt attribute can keep assistive technology from announcing it unnecessarily. Avoid placing essential instructions only inside an image.</p>
+<h2 id="routine">A repeatable routine</h2>
+<p>Keep the original, choose the destination and shape, export an appropriately sized copy, compress it, then inspect the result in context. Save the versions you actually use. A few deliberate checks are more useful than chasing a single magic quality percentage.</p>
+</article>
+<aside class="post-sidebar">
+<div class="toc-box"><div class="toc-title">Contents</div>
+<nav class="toc-list" aria-label="Article contents">
+<a href="#destination">1. Start with the destination</a>
+<a href="#dimensions">2. Choose the dimensions</a>
+<a href="#compress">3. Compress a copy</a>
+<a href="#check">4. Check the exported file</a>
+<a href="#context">5. Add useful context</a>
+<a href="#routine">A repeatable routine</a>
+</nav></div></aside>
+</div>
+<div class="post-nav-end"><a class="btn btn-secondary" href="./">All articles</a></div>
+</main>
+</body>
+</html>
