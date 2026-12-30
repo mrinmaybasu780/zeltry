@@ -203,14 +203,21 @@
     quality.addEventListener("input", () => {
       qualityValue.textContent = quality.value + "%";
     });
-    format.addEventListener("change", syncQualityControl);
+    format.addEventListener("change", () => { syncQualityControl(); updateDimensionText(); });
     download.addEventListener("click", async () => {
       if (!selected) return;
       const canvas = document.createElement("canvas");
       canvas.width = Math.max(1, Number(width.value));
       canvas.height = Math.max(1, Number(height.value));
       canvas.getContext("2d").drawImage(selected.image, 0, 0, canvas.width, canvas.height);
-      const blob = await canvasBlob(canvas, format.value, Number(quality.value) / 100);
+      const source = selected;
+      const outputFormat = format.value;
+      const outputWidth = width.value;
+      const outputHeight = height.value;
+      const outputQuality = quality.value;
+      const blob = await canvasBlob(canvas, outputFormat, Number(outputQuality) / 100);
+      if (selected !== source || format.value !== outputFormat || width.value !== outputWidth || height.value !== outputHeight || quality.value !== outputQuality) return;
+      if (!blob || blob.type !== outputFormat) { dimensions.textContent = "Could not export this format. Try JPG or PNG."; return; }
       const ext = format.value.split("/")[1].replace("jpeg", "jpg");
       downloadBlob(blob, fileStem(selected.file.name) + "-" + canvas.width + "x" + canvas.height + "." + ext);
     });
