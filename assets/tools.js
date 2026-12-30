@@ -75,35 +75,63 @@
       qualityValue.textContent = lossless ? "Lossless" : quality.value + "%";
     }
 
-    async function render() {
-      if (!selected) return;
+    let fileSequence = 0;
+  let renderSequence = 0;
+  async function render() {
+    const snapshot = selected;
+    if (!snapshot) return;
+    const sequence = ++renderSequence;
+    result = null;
+    download.disabled = true;
+    outputMetric.textContent = "--";
+    status.textContent = "Processing";
+    try {
       const canvas = document.createElement("canvas");
-      canvas.width = selected.image.naturalWidth;
-      canvas.height = selected.image.naturalHeight;
-      canvas.getContext("2d").drawImage(selected.image, 0, 0);
+      canvas.width = snapshot.image.naturalWidth;
+      canvas.height = snapshot.image.naturalHeight;
+      canvas.getContext("2d").drawImage(snapshot.image, 0, 0);
       const mime = format.value;
       const q = Number(quality.value) / 100;
-      result = await canvasBlob(canvas, mime, q);
-      sourceMetric.textContent = formatBytes(selected.file.size);
-      outputMetric.textContent = formatBytes(result.size);
+      const blob = await canvasBlob(canvas, mime, q);
+      if (sequence !== renderSequence || selected !== snapshot) return;
+      if (!blob || blob.type !== mime) throw new Error("This format is not supported. Choose JPG or PNG.");
+      result = blob;
+      sourceMetric.textContent = formatBytes(snapshot.file.size);
+      outputMetric.textContent = formatBytes(blob.size);
+      status.textContent = blob.size > snapshot.file.size ? "Larger than original" : "Ready";
       download.disabled = false;
-      status.textContent = "Ready";
+    } catch (error) {
+      if (sequence !== renderSequence || selected !== snapshot) return;
+      status.textContent = error.message || "Could not process image.";
     }
+  }
+  attachDropzone(zone, input, async (file) => {
+    if (!file) return;
+    const sequence = ++fileSequence;
+    ++renderSequence;
+    result = null;
+    download.disabled = true;
+    if (selected) URL.revokeObjectURL(selected.url);
+    selected = null;
+    preview.removeAttribute("src");
+    zone.classList.remove("has-image");
+    sourceMetric.textContent = "--";
+    outputMetric.textContent = "--";
+    status.textContent = "Loading";
+    input.value = "";
+    try {
+      const loaded = await loadImage(file);
+      if (sequence !== fileSequence) { URL.revokeObjectURL(loaded.url); return; }
+      selected = loaded;
+      preview.src = loaded.url;
+      zone.classList.add("has-image");
+      await render();
+    } catch (error) {
+      if (sequence === fileSequence) status.textContent = error.message || "Could not open image.";
+    }
+  });
 
-    attachDropzone(zone, input, async (file) => {
-      try {
-        if (selected) URL.revokeObjectURL(selected.url);
-        selected = await loadImage(file);
-        preview.src = selected.url;
-        zone.classList.add("has-image");
-        status.textContent = "Processing";
-        await render();
-      } catch (error) {
-        status.textContent = error.message;
-      }
-    });
-
-    quality.addEventListener("input", () => {
+  quality.addEventListener("input", () => {
       qualityValue.textContent = quality.value + "%";
       render();
     });
