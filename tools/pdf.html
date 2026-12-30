@@ -47,7 +47,7 @@ li { margin: 8px 0; overflow-wrap: anywhere; }
 <h2 id="merge-title">Merge PDFs</h2>
 <p>Add up to 10 PDFs, then arrange them in the order you want. Total limit: 25 MB and 200 pages.</p>
 <label for="merge-input">Add PDF files</label>
-<input id="merge-input" type="file" accept=".pdf,application/pdf" multiple>
+<input id="merge-input" aria-label="Add PDF files" type="file" accept=".pdf,application/pdf" multiple>
 <ol id="file-list" aria-label="PDF order"></ol>
 <button id="merge" type="button" disabled>Merge</button>
 <p id="merge-status" role="status" aria-live="polite"></p>
@@ -57,7 +57,7 @@ li { margin: 8px 0; overflow-wrap: anywhere; }
 <h2 id="extract-title">Extract pages</h2>
 <p>Choose one PDF and enter pages in order, for example <b>1-3, 5</b>. Limit: 25 MB and 200 pages.</p>
 <label for="extract-input">Choose a PDF</label>
-<input id="extract-input" type="file" accept=".pdf,application/pdf">
+<input id="extract-input" aria-label="Choose a PDF" type="file" accept=".pdf,application/pdf">
 <label for="pages">Pages to keep</label>
 <input id="pages" type="text" inputmode="text" placeholder="1-3, 5" autocomplete="off">
 <button id="extract" type="button" disabled>Extract pages</button>
