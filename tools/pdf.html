@@ -47,8 +47,8 @@ li { margin: 8px 0; overflow-wrap: anywhere; }
 <h2 id="merge-title">Merge PDFs</h2>
 <p>Add up to 10 PDFs, then arrange them in the order you want. Total limit: 25 MB and 200 pages.</p>
 <label for="merge-input">Add PDF files</label>
-<input id="merge-input" aria-label="Add PDF files" type="file" accept=".pdf,application/pdf" multiple>
-<ol id="file-list" aria-label="PDF order"></ol>
+<input id="merge-input" aria-label="Add PDF files" aria-describedby="merge-help file-count" type="file" accept=".pdf,application/pdf" multiple>
+<p id="merge-help">The picker resets after each addition. Added files appear in the PDF order list.</p><p id="file-count">0 PDFs added.</p><ol id="file-list" aria-label="PDF order"></ol>
 <button id="merge" type="button" disabled>Merge</button>
 <p id="merge-status" role="status" aria-live="polite"></p>
 <a id="merge-download" class="download" hidden>Download merged PDF</a>
@@ -91,7 +91,7 @@ function controls() {
             list.querySelectorAll('button').forEach(b => { const i = Number(b.dataset.index); b.disabled = busy || (b.dataset.action === 'up' && i === 0) || (b.dataset.action === 'down' && i === files.length - 1); });
 }
 function renderList() {
-      list.replaceChildren();
+      $('file-count').textContent = files.length + (files.length === 1 ? ' PDF added.' : ' PDFs added.'); list.replaceChildren();
         files.forEach((file, index) => {
                 const li = document.createElement('li');
                     const name = document.createElement('span');
@@ -117,7 +117,7 @@ mi.addEventListener('change', () => {
           if (files.length + added.length > MAX_FILES || [...files, ...added].reduce((n, f) => n + f.size, 0) > MAX_BYTES) {
                 ms.textContent = 'Choose up to 10 files totalling no more than 25 MB.'; renderList(); return;
           }
-            files.push(...added); renderList();
+            files.push(...added); renderList(); if (ready && added.length) ms.textContent = $('file-count').textContent;
 });
 list.addEventListener('click', event => {
       const button = event.target.closest('button');
