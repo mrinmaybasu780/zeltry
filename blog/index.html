@@ -147,14 +147,8 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
     <script src="../assets/app.js"></script>
     <script>
-      function filterPosts(tag, btn) {
-        document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
-        btn.classList.add('active');
-        document.querySelectorAll('.post-link').forEach(link => {
-          link.style.display = (tag === 'all' || link.dataset.tag === tag) ? 'block' : 'none';
-        });
-      }
-      /* Mailchimp handles form submission */
+    const filterStatus = document.createElement('p'); filterStatus.setAttribute('role', 'status'); filterStatus.style.marginTop = '1rem'; document.querySelector('.filter-row').after(filterStatus); document.querySelectorAll('.filter-btn').forEach(b => b.setAttribute('aria-pressed', String(b.classList.contains('active')))); function filterPosts(tag, btn) { let count = 0; document.querySelectorAll('.filter-btn').forEach(b => { const active = b === btn; b.classList.toggle('active', active); b.setAttribute('aria-pressed', String(active)); }); document.querySelectorAll('.post-link').forEach(link => { const match = tag === 'all' || link.dataset.tag === tag; link.style.display = match ? 'block' : 'none'; if (match) count++; }); filterStatus.textContent = count ? `${count} ${count === 1 ? 'article' : 'articles'} shown.` : 'No articles in this category yet.'; }
+          /* Mailchimp handles form submission */
     </script>
   <script>
     gsap.registerPlugin(ScrollTrigger);
