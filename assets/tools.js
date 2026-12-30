@@ -152,8 +152,8 @@
     const input = resizer.querySelector("[data-file]");
     const zone = resizer.querySelector("[data-dropzone]");
     const preview = resizer.querySelector("[data-preview]");
-    const width = resizer.querySelector("[data-width]");
-    const height = resizer.querySelector("[data-height]");
+    const width = resizer.querySelector("input[data-width]");
+    const height = resizer.querySelector("input[data-height]");
     const format = resizer.querySelector("[data-format]");
     const quality = resizer.querySelector("[data-quality]");
     const qualityValue = resizer.querySelector("[data-quality-value]");
